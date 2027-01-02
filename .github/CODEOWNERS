@@ -1,5 +1,5 @@
 # Replace or extend ownership rules for generated repositories.
-* @cvsz
+* @cvsz @arin-z
 
 /.github/ @cvsz
 /SECURITY.md @cvsz
